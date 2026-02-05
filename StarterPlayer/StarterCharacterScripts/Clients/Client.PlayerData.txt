@@ -1,0 +1,9 @@
+local Data = {
+	
+	ViewmodelType = "Default",
+	
+	Viewmodel = nil;
+	
+}
+
+return Data
